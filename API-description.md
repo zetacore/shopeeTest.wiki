@@ -4,11 +4,11 @@ Controller at  host:/foreign_exchange
 |POST |/create|
 |:---|:----|
 |Description|create new foreign exchange|
-|Required body|{<br>date =[date]<br>exchange_rate ={<br>&nbsp;&nbsp;&nbsp;exchangeFrom =[string]<br>&nbsp;&nbsp;&nbsp;exchangeTo =[string]<br>&nbsp;&nbsp;&nbsp;rate =[double]<br>&nbsp;&nbsp;&nbsp;}<br>}|
+|Required body|{<br>date =[date]<br>exchangeRate ={<br>&nbsp;&nbsp;&nbsp;exchangeFrom =string<br>&nbsp;&nbsp;&nbsp;exchangeTo =string<br>&nbsp;&nbsp;&nbsp;rate =double<br>&nbsp;&nbsp;&nbsp;}<br>}|
 |Success Response|Code:200|
 
-|POST |/create|
+|GET |/find_by_date|
 |:---|:----|
-|Description|create new foreign exchange|
-|Required body||
-|Success Response|Code:200|
+|Description|find and show foreign exchange by date and show all exchange rate's rates and average|
+|Required param| (Date)date|
+|Success Response|Code:200<br>Content:<br>{<br>date = date[]<br>exchangeFrom=string[]<br>exchangeTo=string[]<br>rate=double[]<br>}|

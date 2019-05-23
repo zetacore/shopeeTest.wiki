@@ -1,4 +1,4 @@
-API contract & description
+API contract & description  
 Controller at  host:/foreign_exchange
 
 |POST |/create|

@@ -18,3 +18,15 @@ Controller at  host:/foreign_exchange
 |Description|find and show 7 most recent foreign exchange<br> and show average and varience|
 |Required param| null|
 |Success Response|Code:200<br>Content:<br>{<br>average = double<br>varience = double<br>date = date[]<br>rate=double[]<br>}|
+
+|GET |/add_exchange_rate|
+|:---|:----|
+|Description|add new exchange rate to all foreign exchange|
+|Required param| exchangeFrom= string<br>exchangeTo=string|
+|Success Response|Code:200|
+
+|GET |/delete|
+|:---|:----|
+|Description|delete a matching exchange rate from all foreign exchange|
+|Required param| exchangeFrom= string<br>exchangeTo=string|
+|Success Response|Code:200|

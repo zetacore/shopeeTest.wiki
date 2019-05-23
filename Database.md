@@ -23,7 +23,7 @@
 CREATE TABLE public.foreign_exchange  
 (  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;id character varying,  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date date[],  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date date,  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mark_for_delete boolean,  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PRIMARY KEY (id)  
 )  

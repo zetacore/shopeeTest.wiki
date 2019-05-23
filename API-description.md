@@ -9,6 +9,12 @@ Controller at  host:/foreign_exchange
 
 |GET |/find_by_date|
 |:---|:----|
-|Description|find and show foreign exchange by date and show all exchange rate's rates and average|
+|Description|find and show foreign exchange by date<br> and show all exchange rate's rates and average|
 |Required param| (Date)date|
 |Success Response|Code:200<br>Content:<br>{<br>date = date[]<br>exchangeFrom=string[]<br>exchangeTo=string[]<br>rate=double[]<br>}|
+
+|GET |/recent_exchange_rate|
+|:---|:----|
+|Description|find and show 7 most recent foreign exchange<br> and show average and varience|
+|Required param| null|
+|Success Response|Code:200<br>Content:<br>{<br>average = double<br>varience = double<br>date = date[]<br>rate=double[]<br>}|
